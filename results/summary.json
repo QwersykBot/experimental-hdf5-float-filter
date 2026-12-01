@@ -1,0 +1,190 @@
+{
+  "verdict": "COMPATIBILITY_CHECK_PASSED",
+  "previous_frozen_10_percent_screen": "FAILED; unchanged. These six fields are consumed integration fixtures, not a new blind corpus.",
+  "freeze_sha256": "2d90b8ae0ecba43fb8ebf1cf3a93e6082c8f93038ee692b29b8b48c2422ae3ba",
+  "fields": [
+    {
+      "field": "PS",
+      "candidate_native_bytes": 6418541,
+      "best_selected_native_bytes": 10154709,
+      "best_selected_native_method": "shuffle_zstd19",
+      "saving_vs_selected_native_percent": 36.79246741585603,
+      "previous_indexed_candidate_bytes": 6390581,
+      "native_minus_indexed_candidate_bytes": 27960,
+      "prior_stronger_envelope_bytes": 7561284,
+      "diagnostic_saving_vs_prior_envelope_percent": 15.113081323224996,
+      "write_close_seconds": 0.6581434499967145,
+      "h5py_full_read_seconds": 0.04440838300070027,
+      "netcdf_full_read_seconds": 0.08448545900319004,
+      "candidate_metadata_bytes": 10808,
+      "candidate_peak_writer_rss_kib": 108476
+    },
+    {
+      "field": "TAUX",
+      "candidate_native_bytes": 12812319,
+      "best_selected_native_bytes": 16399425,
+      "best_selected_native_method": "shuffle_zstd19",
+      "saving_vs_selected_native_percent": 21.873364462473532,
+      "previous_indexed_candidate_bytes": 12783736,
+      "native_minus_indexed_candidate_bytes": 28583,
+      "prior_stronger_envelope_bytes": 13902050,
+      "diagnostic_saving_vs_prior_envelope_percent": 7.838635309181019,
+      "write_close_seconds": 0.8503095069972915,
+      "h5py_full_read_seconds": 0.07682469799328828,
+      "netcdf_full_read_seconds": 0.05990164299873868,
+      "candidate_metadata_bytes": 10808,
+      "candidate_peak_writer_rss_kib": 108472
+    },
+    {
+      "field": "PRECT",
+      "candidate_native_bytes": 13095597,
+      "best_selected_native_bytes": 16431069,
+      "best_selected_native_method": "shuffle_zstd19",
+      "saving_vs_selected_native_percent": 20.299786946302767,
+      "previous_indexed_candidate_bytes": 13055078,
+      "native_minus_indexed_candidate_bytes": 40519,
+      "prior_stronger_envelope_bytes": 14259992,
+      "diagnostic_saving_vs_prior_envelope_percent": 8.165467414006965,
+      "write_close_seconds": 0.6371767839955282,
+      "h5py_full_read_seconds": 0.046297757005959284,
+      "netcdf_full_read_seconds": 0.06103806000464829,
+      "candidate_metadata_bytes": 10808,
+      "candidate_peak_writer_rss_kib": 108500
+    },
+    {
+      "field": "CLDTOT",
+      "candidate_native_bytes": 12601650,
+      "best_selected_native_bytes": 15549144,
+      "best_selected_native_method": "shuffle_zstd19",
+      "saving_vs_selected_native_percent": 18.95598883128229,
+      "previous_indexed_candidate_bytes": 12564304,
+      "native_minus_indexed_candidate_bytes": 37346,
+      "prior_stronger_envelope_bytes": 13805548,
+      "diagnostic_saving_vs_prior_envelope_percent": 8.720392700094193,
+      "write_close_seconds": 0.5508593640042818,
+      "h5py_full_read_seconds": 0.04521135299728485,
+      "netcdf_full_read_seconds": 0.06394680299854372,
+      "candidate_metadata_bytes": 10808,
+      "candidate_peak_writer_rss_kib": 108508
+    },
+    {
+      "field": "FLNS",
+      "candidate_native_bytes": 11737005,
+      "best_selected_native_bytes": 14899880,
+      "best_selected_native_method": "shuffle_zstd19",
+      "saving_vs_selected_native_percent": 21.227519953180828,
+      "previous_indexed_candidate_bytes": 11701808,
+      "native_minus_indexed_candidate_bytes": 35197,
+      "prior_stronger_envelope_bytes": 13035790,
+      "diagnostic_saving_vs_prior_envelope_percent": 9.963224323190234,
+      "write_close_seconds": 0.5673564489989076,
+      "h5py_full_read_seconds": 0.047444322997762356,
+      "netcdf_full_read_seconds": 0.0628365659940755,
+      "candidate_metadata_bytes": 10808,
+      "candidate_peak_writer_rss_kib": 108500
+    },
+    {
+      "field": "ICEFRAC",
+      "candidate_native_bytes": 2027084,
+      "best_selected_native_bytes": 2625142,
+      "best_selected_native_method": "shuffle_zstd19",
+      "saving_vs_selected_native_percent": 22.781929510860742,
+      "previous_indexed_candidate_bytes": 2007361,
+      "native_minus_indexed_candidate_bytes": 19723,
+      "prior_stronger_envelope_bytes": 2300493,
+      "diagnostic_saving_vs_prior_envelope_percent": 11.884800344969538,
+      "write_close_seconds": 0.33203691500239074,
+      "h5py_full_read_seconds": 0.03459198900236515,
+      "netcdf_full_read_seconds": 0.04756051100412151,
+      "candidate_metadata_bytes": 10808,
+      "candidate_peak_writer_rss_kib": 108124
+    }
+  ],
+  "pooled": {
+    "candidate_native_bytes": 58692196,
+    "best_selected_native_bytes": 76059369,
+    "previous_indexed_candidate_bytes": 58502868,
+    "native_minus_indexed_candidate_bytes": 189328,
+    "prior_stronger_envelope_bytes": 64865157,
+    "candidate_metadata_bytes": 64848,
+    "saving_vs_selected_native_percent": 22.83370639059601,
+    "native_overhead_vs_indexed_percent": 0.3236217410742981,
+    "diagnostic_saving_vs_prior_envelope_percent": 9.516605347922003
+  },
+  "method_totals": {
+    "candidate": {
+      "complete_file_bytes": 58692196,
+      "write_close_seconds": 3.5958824689951143,
+      "h5py_full_read_seconds": 0.2947785029973602,
+      "netcdf_full_read_seconds": 0.37976904200331774
+    },
+    "deflate9": {
+      "complete_file_bytes": 78507711,
+      "write_close_seconds": 6.661219378998794,
+      "h5py_full_read_seconds": 0.503333818000101,
+      "netcdf_full_read_seconds": 0.46805302798748016
+    },
+    "shuffle_zstd9": {
+      "complete_file_bytes": 78681018,
+      "write_close_seconds": 1.4663406310137361,
+      "h5py_full_read_seconds": 0.17547481899964623,
+      "netcdf_full_read_seconds": 0.1643487340043066
+    },
+    "shuffle_zstd19": {
+      "complete_file_bytes": 76059369,
+      "write_close_seconds": 15.520144456000708,
+      "h5py_full_read_seconds": 0.21227333800197812,
+      "netcdf_full_read_seconds": 0.1840034519918845
+    },
+    "zfp_reversible": {
+      "complete_file_bytes": 81174551,
+      "write_close_seconds": 1.173304076990462,
+      "h5py_full_read_seconds": 0.9803659460230847,
+      "netcdf_full_read_seconds": 1.043036648996349
+    }
+  },
+  "costs": {
+    "metered_child_controller_cpu_seconds": 91.058002945,
+    "separate_setup_packaging_reserve_seconds": 60,
+    "retained_new_direct_download_bytes": 69195,
+    "small_metadata_allowance_bytes": 1000000,
+    "application_jobs": 120,
+    "application_last_job_end_utc": "2026-12-01T17:36:30.693324+00:00",
+    "all_recorded_attempts": 163,
+    "failed_setup_jobs": [
+      "baseline_controls_write",
+      "baseline_zfp_hdf5_write"
+    ],
+    "cancellation_test": [
+      {
+        "name": "cancellation_control",
+        "start_utc": "2026-12-01T17:28:35.581147+00:00",
+        "end_utc": "2026-12-01T17:28:39.007185+00:00",
+        "status": "operator_stop",
+        "exit_code": -15,
+        "wall_seconds": 3.4260427951812744,
+        "child_cpu_seconds": 0.012652,
+        "controller_cpu_seconds": 0.082809293,
+        "cpu_seconds": 0.09546210399999999,
+        "child_peak_rss_kib": 7356,
+        "observed_group_peak_rss_bytes": 6422528,
+        "download_bodies_bytes_present": 69195,
+        "command": [
+          "python",
+          "-c",
+          "import time; time.sleep(30)"
+        ]
+      }
+    ]
+  },
+  "limitations": [
+    "Temporary test filter320; no registration or stable archival format promise",
+    "Two ABI-specific plugin builds for installed reader HDF5 libraries",
+    "Only little-endian IEEEfloat32,2D,fixed512x512 chunks,sole filter",
+    "One historical CESM corpus; no new generalization evidence",
+    "Full files and padded chunks counted; partial byte annotations are logical chunk payloads, not measured physical I/O",
+    "One buffered write timing per field/method, three full-read samples per isolated reader; OS cache uncontrolled, no fsync",
+    "Native subset omits indexed FPZIP/Blosc2 from same-container comparison; original stronger envelope retained separately",
+    "No adoption, production deployment, external validation or economic outcome"
+  ]
+}

@@ -1,0 +1,43 @@
+License scope and attribution
+=============================
+
+The MIT license applies only to this project's authored code, experiment
+results and documentation. It does not relicense upstream declarations,
+dependencies, their embedded components, or source datasets. The immutable
+historical evidence ZIP is accompanied by these same notices; retain them
+when redistributing its authored source or the HDF5 ABI declarations.
+
+HDF5 ABI declarations
+---------------------
+hdf5_abi.h (including the frozen copy in the evidence ZIP) is a small adapted
+declaration subset of the public HDF5 C ABI. Full upstream copyright notices,
+conditions, disclaimers, contributor/funding notices are retained verbatim in
+THIRD_PARTY/HDF5-LICENSE.txt, from:
+https://raw.githubusercontent.com/HDFGroup/hdf5/hdf5_2.0.0/LICENSE
+Reference headers: H5Zdevelop.h and H5Ipublic.h at that same upstream tag.
+HDF5 copyright: The HDF Group (2006); NCSA HDF5 copyright: The Board of Trustees
+of the University of Illinois (1998-2006). All rights reserved.
+The upstream HDF5 license remains applicable to the upstream portions.
+No endorsement by The HDF Group, the University, or contributors is implied.
+
+Dependencies
+------------
+C-Blosc 1.21.5 is an external dependency, not vendored here. Its upstream
+license is retained for attribution in THIRD_PARTY/C-Blosc-LICENSE.txt, from:
+https://raw.githubusercontent.com/Blosc/c-blosc/v1.21.5/LICENSE.txt
+Copyright (c) 2009-2018 Francesc Alted; copyright (c) 2019-present Blosc
+Development Team. This notice does not relicense C-Blosc or its embedded codecs.
+HDF5, h5py, netCDF-C, netCDF4-Python, NumPy, hdf5plugin, Zstd and other installed
+dependencies retain their respective upstream licenses. No dependency binaries,
+Python wheels, or upstream reference headers are redistributed in this repo.
+
+Data and prior comparisons
+--------------------------
+The source corpus is SDRBench CESM atmospheric data, attributed to Mark Taylor,
+Sandia National Laboratories; DOE NNSA ECP and CODAR.
+https://huggingface.co/datasets/sdrbench/cesm-atm
+Revision: 461ce06b8ae6e00a3192b3c1d523d3e4c8668901
+No raw CESM fields or their reversible compressed copies are redistributed.
+Data remain subject to their source terms; the project MIT license does not
+apply to them. FPZIP, Blosc2, FPcompress, ndzip and ZFP are credited as the
+upstream methods used in the preserved comparisons, not project inventions.
